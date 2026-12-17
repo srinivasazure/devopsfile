@@ -1,0 +1,25 @@
+ 1  yum install git -y  - install git
+    2  git --version       - to check the git version
+    3  mkdir               - create directory
+    4  ls                  - to display names of files and folders
+    5  clear               - to clear commands
+    6  cd                  - change directory
+    7  git init            - to initiate the git
+    8  touch filename      - to create file 
+    9  git status          - to check the status
+   10  vi filename         - to enter into editor ( visual index)
+   11  git add .           - to add all files
+   12  git config --global user.name "srinivas.s"
+   13  git config --global user.email "srinivas.s@gmail.com"
+   14  git branch          - to list the all branches
+   15  git commit -m"message" - to commit the saved changes
+   16  git log             - it displays author and commit changes history
+   17  git checkout -b name - to create new branch
+   18  git checkout branchname - to change the branch
+   19  git remote add origin httpslink - to add remote reository
+   20  git push            - to transfer local to remote
+   21  git push origin Dev
+   22  git pull            - fetch from remote to our current branch 
+   23  git pull origin master
+   24  git merge branchname - it merge all files into current branch
+   25  git clone httpslink - it copies remote repo to our local
